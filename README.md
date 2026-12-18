@@ -14,7 +14,7 @@ My MSc thesis, *Algorithmic Taboos: Dialogical Repression and the Differential T
 
 - MSc Erasmus Mundus Global MINDS, University of Limerick, First Class Honours, 2026
 - BSc Psychology, University of Nigeria, Nsukka, First Class Honours
-- Affiliations: Society for the Improvement of Psychological Science, Psychological Science Accelerator, World Council on Intercultural Competence, FORRT
+- Affiliations: Society for the Improvement of Psychological Science, Psychological Science Accelerator, World Council on Intercultural Competence, FORRT, Project Implicit (Nigerian International Sites Team)
 
 ## Find me
 
